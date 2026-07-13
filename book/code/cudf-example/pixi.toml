@@ -1,0 +1,12 @@
+[workspace]
+channels = ["rapidsai", "conda-forge"]
+name = "cudf-example"
+platforms = [{ name = "linux-64-cuda", platform = "linux-64", cuda = "12" }]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+cudf = ">=25.6.0,<26"
+requests = ">=2.32.4,<3"
+aiohttp = ">=3.12.13,<4"
